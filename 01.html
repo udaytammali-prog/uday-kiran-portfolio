@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Uday Kiran</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+/* Main container */
+.container {
+    text-align: center;
+    position: relative;
+}
+
+/* Top text */
+.heading {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 60px;
+}
+
+.heading span {
+    color: #4fc3f7;
+    font-weight: bold;
+}
+
+/* Card */
+.card {
+    background: white;
+    width: 350px;
+    padding: 80px 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    position: relative;
+}
+
+/* Profile image (floating) */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Name */
+h2 {
+    margin-bottom: 10px;
+}
+
+/* Role */
+.role {
+    color: #2c7da0;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Description */
+.desc {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.buttons a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin: 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.linkedin {
+    background: #0077b5;
+    color: white;
+}
+
+.github {
+    background: black;
+    color: white;
+}
+
+/* Skills section */
+.skills {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+}
+
+.skill {
+    text-align: center;
+    font-size: 13px;
+}
+
+.skill span {
+    display: block;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heading">
+        Hi, I'm <span>Uday Kiran</span>
+    </div>
+
+    <div class="card">
+
+        <!-- Replace with your image -->
+        <img src="profile1.png" class="profile-img" alt="Uday Kiran">
+
+        <h2>Uday Kiran</h2>
+
+        <div class="role">
+            CYBERSECURITY ENTHUSIAST | DEVELOPER
+        </div>
+
+        <p class="desc">
+            Passionate about cybersecurity, ethical hacking, and building secure solutions.
+            Always learning and exploring new technologies.
+        </p>
+
+        <div class="buttons">
+            <a href="https://www.linkedin.com/in/uday-kiran-67190b36a/" target="_blank" class="linkedin">LinkedIn</a>
+            <a href="https://github.com/udaytammali-prog" target="_blank" class="github">GitHub</a>
+        </div>
+
+        <div class="skills">
+            <div class="skill">
+                🔐
+                <span>Cybersecurity</span>
+                <div>Learning & Exploring</div>
+            </div>
+
+            <div class="skill">
+                💻
+                <span>Development</span>
+                <div>Building & Coding</div>
+            </div>
+
+            <div class="skill">
+                🎓
+                <span>Learning</span>
+                <div>Always Improving</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Let's connect and build something amazing together!
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
